@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Snježana Todić — freelance copywriter creating clear, thoughtful and engaging words for brands.">
+<title>Snježana Todić | Copywriter & Content Writer</title>
+<style>
+:root{--ink:#24231f;--muted:#706d65;--cream:#f7f4ee;--paper:#fffefa;--accent:#a65d43;--line:#e6e0d6;--sage:#dfe5d9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:25px 0;border-bottom:1px solid var(--line)}.brand{font-family:Georgia,serif;font-size:22px;font-weight:bold;letter-spacing:-.5px}.navlinks{display:flex;gap:27px;font-size:13px;color:var(--muted)}.navlinks a:hover,.textlink:hover{color:var(--accent)}
+.hero{padding:105px 0 95px;display:grid;grid-template-columns:1.25fr .75fr;gap:65px;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:2.4px;font-size:11px;color:var(--accent);font-weight:bold}.hero h1{font:normal clamp(48px,7vw,82px)/1.02 Georgia,serif;letter-spacing:-3px;margin:20px 0 25px;max-width:720px}.hero h1 em{color:var(--accent);font-weight:normal}.hero p{font-size:17px;color:var(--muted);max-width:560px}.actions{display:flex;gap:13px;margin-top:32px;flex-wrap:wrap}.btn{padding:13px 21px;border:1px solid var(--ink);font-size:13px;display:inline-block}.btn.primary{background:var(--ink);color:white}.btn:hover{transform:translateY(-2px)}.hero-card{background:var(--sage);min-height:390px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;position:relative}.hero-card:before{content:"";position:absolute;inset:17px;border:1px solid rgba(36,35,31,.2);pointer-events:none}.hero-card .bigquote{font:normal 39px/1.15 Georgia,serif;max-width:310px;position:relative}.hero-card .small{font-size:11px;text-transform:uppercase;letter-spacing:2px;position:relative}
+section{padding:82px 0;border-top:1px solid var(--line)}.sectionhead{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:38px}.sectionhead h2{font:normal clamp(35px,5vw,52px)/1.05 Georgia,serif;letter-spacing:-1.5px;margin:10px 0 0}.sectionhead p{max-width:390px;color:var(--muted);font-size:14px;margin:0}
+.aboutgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}.aboutnote{background:var(--paper);padding:30px;border:1px solid var(--line);font:normal 25px/1.35 Georgia,serif}.aboutcopy{color:var(--muted);font-size:16px}.aboutcopy strong{color:var(--ink)}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.service{background:var(--paper);padding:28px;min-height:185px}.service .num{font-size:11px;color:var(--accent);letter-spacing:1px}.service h3{font:normal 24px Georgia,serif;margin:20px 0 8px}.service p{font-size:13px;color:var(--muted);margin:0}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.work{background:var(--paper);border:1px solid var(--line);padding:28px}.worktop{display:flex;justify-content:space-between;gap:12px;align-items:center}.tag{font-size:10px;text-transform:uppercase;letter-spacing:1.4px;color:var(--accent);border:1px solid #d9b9aa;padding:5px 8px}.work h3{font:normal 29px/1.15 Georgia,serif;margin:24px 0 8px}.work .desc{font-size:13px;color:var(--muted)}.sample{background:#f4f0e8;padding:23px;margin:22px 0 15px}.sample .label{font-size:9px;text-transform:uppercase;letter-spacing:1.5px;color:var(--accent);font-weight:bold}.sample h4{font:normal 25px/1.2 Georgia,serif;margin:12px 0}.sample p{font-size:13px;color:#555149;margin:8px 0}.sample .cta{display:inline-block;margin-top:10px;background:var(--ink);color:white;padding:9px 13px;font-size:10px;letter-spacing:.5px}.disclaimer{font-size:11px;color:var(--muted);font-style:italic}
+.processgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px}.step{border-top:2px solid var(--accent);padding-top:17px}.step span{font-size:11px;color:var(--accent);letter-spacing:1px}.step h3{font:normal 24px Georgia,serif;margin:10px 0}.step p{font-size:13px;color:var(--muted)}
+.contact{background:var(--ink);color:#fff;padding:75px 0}.contact .eyebrow{color:#d6a18c}.contact h2{font:normal clamp(42px,6vw,65px)/1.05 Georgia,serif;max-width:700px;margin:15px 0}.contact p{color:#d0ccc4;max-width:520px}.contact .btn{border-color:#fff;color:#fff;margin-top:18px}.contact .btn:hover{background:white;color:var(--ink)}
+footer{padding:25px 0;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:15px}
+@media(max-width:760px){.navlinks{gap:12px;font-size:11px}.hero{grid-template-columns:1fr;padding:70px 0;gap:35px}.hero-card{min-height:270px}.aboutgrid{grid-template-columns:1fr;gap:25px}.services{grid-template-columns:1fr 1fr}.portfolio-grid{grid-template-columns:1fr}.processgrid{grid-template-columns:1fr;gap:25px}.sectionhead{display:block}.sectionhead p{margin-top:16px}section{padding:60px 0}}
+@media(max-width:480px){nav{align-items:flex-start;gap:15px;flex-direction:column}.navlinks{flex-wrap:wrap}.services{grid-template-columns:1fr}.hero h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav>
+<a class="brand" href="#home">Snježana Todić<span style="color:var(--accent)">.</span></a>
+<div class="navlinks"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Selected Work</a><a href="#contact">Contact</a></div>
+</nav>
+</header>
+<main>
+<div class="wrap" id="home">
+<section class="hero" style="border:0">
+<div>
+<div class="eyebrow">Freelance Copywriter · Content Writer</div>
+<h1>Words that make people <em>feel</em> — and act.</h1>
+<p>I help brands turn ideas into clear, engaging messages. From website copy to product descriptions and campaigns, I write with the audience, the brand voice and the goal in mind.</p>
+<div class="actions"><a class="btn primary" href="#work">Explore my work</a><a class="btn" href="#contact">Let's work together</a></div>
+</div>
+<div class="hero-card"><div class="small">A little thought goes a long way</div><div class="bigquote">“The right words can turn a passing glance into a lasting connection.”</div><div class="small">Strategy · Storytelling · Clarity</div></div>
+</section>
+</div>
+<section id="about">
+<div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">A little about me</div><h2>Thoughtful words.<br>Purposeful writing.</h2></div></div>
+<div class="aboutgrid">
+<div class="aboutnote">I believe good copy doesn't just sound beautiful. It makes the message matter.</div>
+<div class="aboutcopy">
+<p>Hi, I'm <strong>Snježana</strong> — a creative writer with an interest in the way language connects people and brands.</p>
+<p>My approach combines curiosity, empathy and attention to detail. I enjoy finding the clearest way to communicate a product's value, shape a consistent brand voice and create content that feels natural rather than forced.</p>
+<p>I'm especially interested in lifestyle, beauty, wellness, education and e-commerce. I’m comfortable developing ideas, adapting tone for different audiences and refining copy to make every sentence work harder.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="services">
+<div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">What I can help with</div><h2>Words for every touchpoint.</h2></div><p>Whether you need a stronger first impression or a more persuasive product story, I can help make your message clear and memorable.</p></div>
+<div class="services">
+<div class="service"><span class="num">01 / WEB</span><h3>Website Copy</h3><p>Homepages, About pages and landing pages that explain what you offer and why it matters.</p></div>
+<div class="service"><span class="num">02 / E-COMMERCE</span><h3>Product Descriptions</h3><p>Benefit-led descriptions that help customers understand the value of a product.</p></div>
+<div class="service"><span class="num">03 / EMAIL</span><h3>Email Marketing</h3><p>Welcoming, promotional and follow-up emails with a clear message and call to action.</p></div>
+<div class="service"><span class="num">04 / SOCIAL</span><h3>Social Media Copy</h3><p>Captions, short-form promotional copy and campaign concepts built for the platform.</p></div>
+<div class="service"><span class="num">05 / CONTENT</span><h3>Blog & Articles</h3><p>Useful, reader-friendly content that informs, engages and supports a brand's voice.</p></div>
+<div class="service"><span class="num">06 / CAMPAIGNS</span><h3>Ad Copy & Headlines</h3><p>Hooks, headlines and concise ad messages that earn attention and invite action.</p></div>
+</div>
+</div>
+</section>
+<section id="work">
+<div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">Selected writing samples</div><h2>A few words in action.</h2></div><p>Concept projects created to demonstrate different copywriting formats, tones and approaches.</p></div>
+<div class="portfolio-grid">
+<article class="work campaign-grand">
+  <div class="worktop"><span class="eyebrow">Brand campaign · Concept 10</span><span class="desc">Grand Coffee</span></div>
+  <h3>Grand Coffee – Bringing Everyone Together</h3>
+  <div class="desc">A heart-warming campaign concept about the small differences that make us unique — and the simple ritual that brings us together.</div>
+  <div class="sample">
+    <div class="label">Campaign storyboard &amp; voiceover</div>
+    <h4>Even though we are different ages…</h4>
+    <p>A granddaughter shows her grandmother something on her phone. The grandmother doesn’t understand, and the granddaughter gives a slight, playful eye-roll.</p>
+    <h4>Even though we listen to different music…</h4>
+    <p>An elderly man is sitting on a park bench, playing chess. A young woman roller-skates past with a large boombox on her shoulder, listening to loud modern music. The man looks disapproving.</p>
+    <h4>Even though we support different teams…</h4>
+    <p>Friends wearing jerseys of rival teams playfully tease one another.</p>
+    <h4>Even though we don’t always agree…</h4>
+    <p>A family is having a lively disagreement around the dinner table.</p>
+    <h4>And yet, there is always something that brings us together.</h4>
+    <p>Someone makes coffee. Its aroma rises from the cup and transforms into a sweet, playful little spirit. It gently tickles everyone’s nose. One by one, they follow it, gather around the table, enjoy their coffee and start chatting.</p>
+    <h4>Grand Coffee. Bringing us all together.</h4>
+  </div>
+  <p class="disclaimer">Independent speculative portfolio concept — not commissioned, approved or produced by Grand Coffee.</p>
+</article>
+<article class="work">
+<div class="worktop"><span class="tag">Beauty · Ad concept</span><span class="num">01</span></div>
+<h3>Skincare that feels like you.</h3><div class="desc">A warm, confidence-led campaign for a daily face moisturiser.</div>
+<div class="sample"><div class="label">Ad headline</div><h4>Your skin. Your story. Your kind of glow.</h4><p>Good skincare isn't about chasing perfection. It's about giving your skin thoughtful care, every single day. Meet your new everyday moisturiser — a little moment of care in a busy routine.</p><span class="cta">MAKE TIME FOR YOUR SKIN</span></div>
+<p class="disclaimer">Speculative portfolio concept — not commissioned client work.</p>
+</article>
+<article class="work">
+<div class="worktop"><span class="tag">E-commerce · Product copy</span><span class="num">02</span></div>
+<h3>Make room for slow mornings.</h3><div class="desc">A product description for a reusable ceramic coffee cup.</div>
+<div class="sample"><div class="label">Product description</div><h4>Your favourite coffee, wherever the day takes you.</h4><p>Meet the everyday cup you'll reach for again and again. With a comfortable shape and a timeless, minimal look, it's made for quiet mornings, desk-side refills and coffee breaks on the go.</p><p>Simple to love. Easy to make part of your routine.</p><span class="cta">FIND YOUR EVERYDAY CUP</span></div>
+<p class="disclaimer">Speculative portfolio concept — not commissioned client work.</p>
+</article>
+<article class="work">
+<div class="worktop"><span class="tag">Email · Welcome sequence</span><span class="num">03</span></div>
+<h3>A warmer welcome.</h3><div class="desc">A welcome email for a small lifestyle and homeware brand.</div>
+<div class="sample"><div class="label">Subject line</div><h4>Welcome in — we're glad you're here.</h4><p>Hi there,</p><p>We're happy you've found us. We believe the little things can make everyday life feel more special — a well-loved mug, a softer corner, a thoughtful detail.</p><p>Take a look around, discover pieces made to fit your everyday, and make yourself at home.</p><span class="cta">EXPLORE THE COLLECTION</span></div>
+<p class="disclaimer">Speculative portfolio concept — not commissioned client work.</p>
+</article>
+<article class="work">
+<div class="worktop"><span class="tag">Social media · Campaign</span><span class="num">04</span></div>
+<h3>Small moments, big memories.</h3><div class="desc">An Instagram caption concept for a children's creative learning brand.</div>
+<div class="sample"><div class="label">Instagram caption</div><h4>Curiosity looks good on little minds. ✨</h4><p>One colourful page. A hundred new questions. And the joy of discovering something all by themselves.</p><p>Make space for creativity, play and learning — one little moment at a time.</p><p>#CreativeKids #LearningThroughPlay #LittleDiscoveries</p></div>
+<p class="disclaimer">Speculative portfolio concept — not commissioned client work.</p>
+</article>
+<article class="work">
+<div class="worktop"><span class="tag">Landing page · Wellness</span><span class="num">05</span></div>
+<h3>Make your daily reset simple.</h3><div class="desc">A landing-page concept for a botanical herbal tea blend.</div>
+<div class="sample"><div class="label">Hero section</div><h4>A calmer moment starts with a cup.</h4><p>Take a breath. Put the kettle on. Our thoughtfully blended herbal tea is an invitation to slow down and make a little space for yourself.</p><p>A comforting daily ritual, made beautifully simple.</p><span class="cta">DISCOVER THE BLEND</span></div>
+<p class="disclaimer">Speculative portfolio concept — not commissioned client work.</p>
+</article>
+<article class="work">
+<div class="worktop"><span class="tag">Blog · Lifestyle</span><span class="num">06</span></div>
+<h3>The art of a slower morning.</h3><div class="desc">A short editorial introduction for a lifestyle blog.</div>
+<div class="sample"><div class="label">Article opening</div><h4>You don't need a perfect morning routine.</h4><p>Some mornings begin with a plan. Others begin with a snoozed alarm and coffee that gets cold before the first sip. Both are real life.</p><p>A slower morning isn't about doing everything differently. It's about choosing one small thing that helps you start the day with a little more intention.</p></div>
+<p class="disclaimer">Speculative portfolio concept — not commissioned client work.</p>
+</article>
+
+<article class="work">
+  <div class="worktop"><span class="tag">Beauty · Shampoo ad</span><span class="num">07</span></div>
+  <h3>Let Your Hair Tell Your Story!</h3>
+  <div class="desc">A benefit-led promotional ad for a nourishing shampoo, focused on softness, confidence and healthy-looking hair.</div>
+  <div class="sample">
+    <div class="label">Promotional ad copy</div>
+    <h4>Let Your Hair Tell Your Story!</h4>
+    <p>Bring your dry, damaged hair back to life with our nourishing shampoo. Enjoy beautifully soft, smooth and fragrant hair that makes you feel confident and irresistible.</p>
+    <p>Let every touch, every movement and every moment make you shine.</p>
+    <span class="cta">GET YOURS TODAY</span>
+    <p>Let your hair turn heads!</p>
+  </div>
+  <p class="disclaimer">Speculative portfolio concept — not commissioned client work.</p>
+</article>
+<article class="work">
+  <div class="worktop"><span class="tag">Beauty · Perfume ad</span><span class="num">08</span></div>
+  <h3>A Scent That Makes You Powerful!</h3>
+  <div class="desc">A confidence-led perfume advertisement for women who value elegance, individuality and self-expression.</div>
+  <div class="sample">
+    <div class="label">Promotional ad copy</div>
+    <h4>A Scent That Makes You Powerful!</h4>
+    <p>Tired after a long day? Give yourself a refreshing touch of elegance. This luxurious perfume is more than just a beautiful fragrance. It's a statement of confidence, femininity and self-worth.</p>
+    <p>Created for women who know their value and aren't afraid to stand out.</p>
+    <p><strong>Feel extraordinary. Be unforgettable.</strong></p>
+    <span class="cta">GET YOURS TODAY</span>
+  </div>
+  <p class="disclaimer">Speculative portfolio concept — not commissioned client work.</p>
+</article>
+<article class="work">
+  <div class="worktop"><span class="tag">Fashion · Handbag ad</span><span class="num">09</span></div>
+  <h3>Be Bold. Be Elegant. Be Unforgettable.</h3>
+  <div class="desc">A fashion-focused promotional ad highlighting style, practicality and timeless elegance.</div>
+  <div class="sample">
+    <div class="label">Promotional ad copy</div>
+    <h4>Be Bold. Be Elegant. Be Unforgettable.</h4>
+    <p>Practical, stylish and effortlessly elegant – this is the bag every woman deserves. Why blend in when you were born to stand out?</p>
+    <p>Designed for women who appreciate luxury, quality and timeless style, this bag is ready to become your everyday favorite.</p>
+    <p>Don't wait for someone else to get it first!</p>
+    <p><strong>Carry confidence. Wear elegance. Walk like a cat!</strong></p>
+  </div>
+  <p class="disclaimer">Speculative portfolio concept — not commissioned client work.</p>
+</article>
+</div>
+</div>
+</section>
+<section id="process">
+<div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">How I work</div><h2>Clear process. Strong copy.</h2></div></div>
+<div class="processgrid">
+<div class="step"><span>STEP 01</span><h3>Understand</h3><p>I learn about your brand, audience, goals and the message you want people to remember.</p></div>
+<div class="step"><span>STEP 02</span><h3>Write</h3><p>I develop the angle, structure and copy, keeping your brand voice and reader in focus.</p></div>
+<div class="step"><span>STEP 03</span><h3>Refine</h3><p>I review the details, improve clarity and polish the final text around your feedback.</p></div>
+</div>
+</div>
+</section>
+<div class="contact" id="contact">
+<div class="wrap">
+<div class="eyebrow">Have a project in mind?</div>
+<h2>Let's find the right words for it.</h2>
+<p>I'm open to freelance projects, collaborations and new opportunities. Tell me a little about what you're working on.</p>
+<a class="btn" href="mailto:snezanatod883@gmail.com?subject=Copywriting%20project%20enquiry">Email me</a>
+</div>
+</div>
+</main>
+<footer class="wrap"><span>© 2026 Snježana Todić · Copywriter Portfolio</span><span>Words with purpose.</span></footer>
+</body>
+</html>
